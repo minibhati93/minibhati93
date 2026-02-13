@@ -37,9 +37,7 @@ Older posts focus on fundamentals; newer writing explores system-level concerns 
 ### Latest blog posts
 
 <!-- BLOG_POSTS_START -->
-
 _Unable to fetch latest posts automatically. Check your feed or Hashnode API._
-
 <!-- BLOG_POSTS_END -->
 
 ### Who this GitHub is for
